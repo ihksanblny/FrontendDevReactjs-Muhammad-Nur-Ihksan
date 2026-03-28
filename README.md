@@ -24,7 +24,7 @@ Aplikasi pencarian restoran yang dibuat sebagai tugas technical test untuk posis
 
 1. **Clone repository ini**:
    ```bash
-   git clone https://github.com/[USERNAME-KAMU]/FrontendDevReactjs-[NAMA-KAMU].git
+   git clone https://github.com/ihksanblny/FrontendDevReactjs-Muhammad-Nur-Ihksan.git
    ```
 2. **Masuk ke direktori project**:
    ```bash
@@ -41,6 +41,9 @@ Aplikasi pencarian restoran yang dibuat sebagai tugas technical test untuk posis
 5. **Buka di browser**: `http://localhost:5173`
 
 ## Detail Akun Demo (Jika Diperlukan)
+```bash
+Website : https://restaurant-finder-ihksan.netlify.app/
+```
 Aplikasi ini tidak memerlukan login (Public API).
 
 ---
